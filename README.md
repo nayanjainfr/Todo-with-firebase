@@ -16,6 +16,31 @@
  - Firebase Firestore (database)
  - React Router (navigation)
  - Basic form handling
+   
+## Project Setup
+- Initialize the project using React.js (without TypeScript)
+- Install and configure Material-UI for consistent and modern UI styling
+- Create reusable components to promote code efficiency and maintainability
+- Develop core UI elements (cards, input fields, buttons) once and reuse them across the application
+
+## Branching Strategy
+```base
+git checkout -b feature/branch-name
+```
+#### 📌 Branch Naming Examples:
+```base 
+feature/project-setup
+```
+```base
+feature/login-page-ui
+```
+- => Create a login page with a form containing email, password, and a submit button. On submit, log the form payload to the console.
+```base
+feature/signup-page-ui
+```
+- => Create a signup page with a form containing username, email, password, and a submit button. On submit, log the form payload to the console.
+
+#### **Note:** Same things with blow tasks
 
 #### Phase 1: Basic UI with best user experience
  - **Tasks:** Create TodoInput Component
@@ -37,12 +62,6 @@
 - Can mark tasks as done ✅
 - Can delete tasks ✅
 - Everything works without refresh ✅
-
-## Project Setup
-- Initialize the project using React.js (without TypeScript)
-- Install and configure Material-UI for consistent and modern UI styling
-- Create reusable components to promote code efficiency and maintainability
-- Develop core UI elements (cards, input fields, buttons) once and reuse them across the application
 
 ## Tech-stack
 ```bash
