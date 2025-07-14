@@ -40,7 +40,7 @@
 
 ## Tech-stack
 ```bash
-  React.js (without TypeScript)  
+  React.js (without TypeScript), React-router-dom,
   Material-UI for UI design
 ```
 #### Phase 2:....
