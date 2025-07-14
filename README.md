@@ -38,6 +38,12 @@
 - Can delete tasks ✅
 - Everything works without refresh ✅
 
+## Project Setup
+- Initialize the project using React.js (without TypeScript)
+- Install and configure Material-UI for consistent and modern UI styling
+- Create reusable components to promote code efficiency and maintainability
+- Develop core UI elements (cards, input fields, buttons) once and reuse them across the application
+
 ## Tech-stack
 ```bash
   React.js (without TypeScript), React-router-dom,
