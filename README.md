@@ -37,8 +37,16 @@
 - Can mark tasks as done ✅
 - Can delete tasks ✅
 - Everything works without refresh ✅
-## Clone the app
 
+## Tech-stack
+```bash
+  React.js (without TypeScript)  
+  Material-UI for UI design
+```
+#### Phase 2:....
+#### Phase 3:....
+
+## Clone the app
 Clone todo-app with token
 
 ```bash
